@@ -1,0 +1,22 @@
+*{box-sizing:border-box}body{margin:0;background:#FBF7F0;color:#3B2F2A;font-family:'Kanit',sans-serif}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px}
+.eyebrow{font-family:'Playfair Display',serif;letter-spacing:.35em;text-transform:uppercase;font-size:12px;color:#8A6D4B;text-align:center}
+h1,h2{font-family:'Trirong',serif;font-weight:500;text-align:center}h2{font-size:32px;margin:8px 0 24px}
+section{padding:64px 0;border-bottom:1px solid #E8DDD0}
+.mono{width:88px;height:88px;border:1px solid #A98A66;border-radius:50%;display:grid;place-items:center;margin:0 auto 20px;font-family:'Playfair Display',serif;font-size:28px}
+.center{text-align:center}
+.count{display:flex;gap:10px;justify-content:center}
+.count div{background:#fff;border:1px solid #E8DDD0;border-radius:16px;padding:14px 0;width:78px;text-align:center}
+.count b{font-size:28px;display:block}.count span{font-size:12px;color:#8A6D4B}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:flex;gap:16px;padding:18px 0;border-bottom:1px dashed #E8DDD0}
+.time{width:70px;font-weight:600}.group{margin:28px 0 8px;font-family:'Playfair Display',serif;letter-spacing:.2em;text-transform:uppercase;color:#8A6D4B;font-size:13px}
+.btn{display:inline-block;background:#5C4632;color:#FBF7F0;padding:14px 28px;border-radius:999px;text-decoration:none;border:none;cursor:pointer;font-size:16px}
+.btn-outline{background:transparent;color:#5C4632;border:1px solid #5C4632}
+.swatches{display:flex;gap:10px;justify-content:center;margin-top:16px}.swatches i{width:44px;height:44px;border-radius:50%;display:block;border:1px solid #ddd}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #D9CBB8;border-radius:12px;background:#fff;font-family:inherit;font-size:15px;margin:6px 0 14px}
+label{font-size:14px;color:#6B5848}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gallery img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;background:#EDE3D6}
+footer{padding:48px 0;text-align:center;color:#8A6D4B}
+@media(max-width:480px){h2{font-size:26px}.count div{width:70px}.count b{font-size:22px}}
